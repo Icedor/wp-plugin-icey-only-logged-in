@@ -3,9 +3,9 @@
 Contributors: icedor
 Tags: authentication, login, protect, development
 Requires at least: 5.5
-Tested up to: 6.7.1
+Tested up to: 6.8.3
 Requires PHP: 7.0
-Stable tag: 1.0.12
+Stable tag: 1.0.13
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
  
@@ -42,6 +42,9 @@ Simply deactivate and delete it from the Plugins menu.
 * Improved text domain handling for translations.
  
 == Changelog ==
+
+= 1.0.13 - 2025-10-08 =
+*Tested support for WordPress 6.8.3*
 
 = 1.0.12 - 2025-10-08 =
 * Security: Replaced the predictable "magic link" key with a secure WordPress nonce.

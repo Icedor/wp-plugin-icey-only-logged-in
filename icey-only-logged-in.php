@@ -4,7 +4,7 @@ Plugin Name: Icey - Only logged in
 Plugin URI: https:/icey.se/
 Description: Only logged-in users can view the site or REST API when activated.
 Author: Icey
-Version: 1.0.12
+Version: 1.0.13
 Author URI: https://icey.se/
 Text Domain: icey-only-logged-in
 Domain Path: /languages
