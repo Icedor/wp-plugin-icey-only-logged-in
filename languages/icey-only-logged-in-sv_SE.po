@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Icey - Only Logged In\n"
+"POT-Creation-Date: 2025-02-06\n"
+"PO-Revision-Date: 2025-02-06\n"
+"Last-Translator: Your Name <your@email.com>\n"
+"Language-Team: Swedish\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.0\n"
+
+msgid "Only logged-in users can view the site or REST API when activated."
+msgstr "Endast inloggade användare kan se webbplatsen eller REST API när det är aktiverat."
+
+msgid "Allow users to visit the site without logging in"
+msgstr "Tillåt användare att besöka webbplatsen utan att logga in"
+
+msgid "Enter all IPs that should be allowed, one per row"
+msgstr "Ange alla IP-adresser som ska tillåtas, en per rad"
+
+msgid "Magic link to add user IP automatically to the list below:"
+msgstr "Magisk länk för att automatiskt lägga till användarens IP på listan nedan:"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Success! Your IP has been added."
+msgstr "Allt gick bra! Din IP har lagts till."
+
+msgid "Your IP is already on the list."
+msgstr "Din IP finns redan på listan."
+
+msgid "Go to site"
+msgstr "Gå till webbplatsen"
+
+msgid "Icey - Only logged in"
+msgstr "Icey - Endast inloggade"
+
+msgid "API Requests are only supported for authenticated requests."
+msgstr "API-förfrågningar stöds endast för autentiserade användare."
+
+msgid "Right click and copy link"
+msgstr "Högerklicka och kopiera länk"
