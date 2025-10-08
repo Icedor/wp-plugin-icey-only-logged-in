@@ -5,7 +5,7 @@ Tags: authentication, login, protect, development
 Requires at least: 5.5
 Tested up to: 6.7.1
 Requires PHP: 7.0
-Stable tag: 1.0.11
+Stable tag: 1.0.12
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
  
@@ -42,6 +42,13 @@ Simply deactivate and delete it from the Plugins menu.
 * Improved text domain handling for translations.
  
 == Changelog ==
+
+= 1.0.12 - 2025-10-08 =
+* Security: Replaced the predictable "magic link" key with a secure WordPress nonce.
+* Performance: Refactored code to prevent logic from running on every page load, improving overall efficiency.
+* Code Quality: Moved inline CSS to a separate, enqueued stylesheet as per WordPress standards.
+* Workflow: Moved plugin development and version control to GitHub.
+
 = 1.0.10 (25-02-06) =
 * Fixed missing `.mo` file requirement for Swedish translation (`sv_SE`).
 * Verified and corrected text domain usage for translation compatibility.
